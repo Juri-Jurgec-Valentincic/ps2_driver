@@ -2,4 +2,4 @@
 
 PS2 keyboard driver for atmega328p (arduino) written in pure c.
 
-Connects stdout to usart console and prints keypresses.
+Connects stdout to usart console and prints key presses.
